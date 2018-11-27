@@ -1,4 +1,4 @@
-Welcome to the FTL wiki!
+Welcome to the Humanitarian Supply Blockchain wiki!
 
 Here's the [Workshop Summary](https://docs.google.com/document/d/1cqPE5uYI78crYyYXzF_V1MZ5e5fUL6LKSNCbP7Yc0Bs/edit?usp=sharing) of our Kickoff in October.
 
