@@ -1,5 +1,7 @@
 Welcome to the FTL wiki!
 
+Here's the <a href="https://docs.google.com/document/d/1cqPE5uYI78crYyYXzF_V1MZ5e5fUL6LKSNCbP7Yc0Bs/edit?usp=sharing" target="_blank">Workshop Summary</a> of our Kickoff in October.
+
 <p>
 1. Questionnaires<br>
 <ul>
