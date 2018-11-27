@@ -10,6 +10,7 @@ Welcome to the FTL wiki!
 <p>
 2. Process & Architecture
 <ul>
-<li><a href="https://docs.google.com/drawings/d/1za8ry-VlHRELhrBb5-fNxpUkSWphMdOqDdvbISIlNCk/edit?usp=sharing">Process from Blockchain Perspective</a></ul>
-<ul><a href="https://docs.google.com/drawings/d/1JWl12NbYE_d8FyyIIkOwyM5UnaUeHT2xFaSY3-RKGW0/edit?usp=sharing!">Proposed Blockchain Architecture</a></ul>
+<li><a href="https://docs.google.com/drawings/d/1za8ry-VlHRELhrBb5-fNxpUkSWphMdOqDdvbISIlNCk/edit?usp=sharing">Process from Blockchain Perspective</a></li>
+<li><a href="https://docs.google.com/drawings/d/1JWl12NbYE_d8FyyIIkOwyM5UnaUeHT2xFaSY3-RKGW0/edit?usp=sharing!">Proposed Blockchain Architecture</a></li>
+</ul>
 </p>
