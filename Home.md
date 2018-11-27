@@ -7,5 +7,5 @@ Here's the [Workshop Summary](https://docs.google.com/document/d/1cqPE5uYI78crYy
 * [Sprint 1 - Part 1](https://goo.gl/forms/QK0e1pFcjkMB71Hh2)
 
 2. Process & Architecture
-[Process from Blockchain Perspective](https://docs.google.com/drawings/d/1za8ry-VlHRELhrBb5-fNxpUkSWphMdOqDdvbISIlNCk/edit?usp=sharing)
-[Proposed Blockchain Architecture](https://docs.google.com/drawings/d/1JWl12NbYE_d8FyyIIkOwyM5UnaUeHT2xFaSY3-RKGW0/edit?usp=sharing!)
+* [Process from Blockchain Perspective](https://docs.google.com/drawings/d/1za8ry-VlHRELhrBb5-fNxpUkSWphMdOqDdvbISIlNCk/edit?usp=sharing)
+* [Proposed Blockchain Architecture](https://docs.google.com/drawings/d/1JWl12NbYE_d8FyyIIkOwyM5UnaUeHT2xFaSY3-RKGW0/edit?usp=sharing!)
